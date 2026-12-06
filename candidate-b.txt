@@ -1,0 +1,7 @@
+FORMULA: ONE-LOCK LOOP (Kling + ElevenLabs + CapCut).
+LOCKS: 1 CHARACTER: sheet "Milo: small orange tabby, big green eyes, blue knitted scarf" + seed 42 + ref frame in every prompt. 2 SOUND: one voice per character — Milo's warm meow (ElevenLabs voice ID fixed). 3 LOOK: 9:16, 24fps, Pixar-style 3D, warm soft light, slow motion brush, CFG 7, frame interpolation on.
+PROMPT: "[Milo sheet], [scene action], Pixar-style 3D, 9:16, seed 42, gentle motion, warm light."
+LOOP: draft scene → gen 4s clip → compare to ref (eyes, scarf, lantern) → keep best, regen worst → next scene reuses last frame as ref.
+S1: Milo walks alone in drizzle, lantern unlit. S2: lantern glows gold, rain becomes sparkles. S3: friends gather under one big umbrella, shared glow.
+SOUND: rain bed -20dB all scenes, piano 60bpm, meow only in Milo's voice; music swells S2→S3.
+CHECK: same seed+sheet+voice+style every scene; if a frame drifts, re-gen from last good frame.
